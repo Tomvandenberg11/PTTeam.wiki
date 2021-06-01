@@ -1,2 +1,2 @@
-# Lokaal uploaden
+## Lokaal uploaden
 Tijdens het testen op je lokale host mag er foto's geupload worden. Als je het wilt pushen naar Github moet je altijd zorgen dat de uploads folder matched met de gegevens van MongoDB.
