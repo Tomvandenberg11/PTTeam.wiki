@@ -7,5 +7,5 @@ if (req.session.loggedIn) {
 // zet hier de code die uitgevoerd moet worden
 } else {
 // ga naar de login
-    res.render('login', { status: '' });
+res.render('login', { status: '' });
 }
