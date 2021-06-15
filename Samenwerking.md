@@ -45,6 +45,8 @@ Met Whatsapp spreken we af wanneer we een meeting hebben. Ook stellen we korte v
 Tijdens het testen op je lokale host mogen er foto's geupload worden. Als je het wilt pushen naar Github moet je altijd zorgen dat de uploads folder matched met de gegevens van MongoDB.
 
 ## Code regels
+
+### Hulpcode
 Bij het maken van een nieuwe route waar de gebruiker niet naartoe mag als die niet is ingelogd kan dit stukje code gebruikt worden:
 ```javascript
 if (req.session.loggedIn) {
