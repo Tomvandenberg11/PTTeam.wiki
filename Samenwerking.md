@@ -1,6 +1,3 @@
-## Lokaal uploaden
-Tijdens het testen op je lokale host mag er foto's geupload worden. Als je het wilt pushen naar Github moet je altijd zorgen dat de uploads folder matched met de gegevens van MongoDB.
-
 ## Communicatie
 ### [Github](https://github.com/Tomvandenberg11/PTTeam)
 Github gaat voor taakverdeling en progressie zijn. Hier zullen we ook een takenbord aanmaken zodat we weten wat er allemaal gedaan moet worden. Verder maken we op Github ook issues aan als we bugs vinden en reviewen we elkaars code.
@@ -43,6 +40,9 @@ Teams gaat voornamelijk voor meeting zijn. Dit zou dus voor overleg zijn of als 
 
 ### [Whatsapp](https://www.whatsapp.com/?lang=nl)
 Met Whatsapp spreken we af wanneer we een meeting hebben. Ook stellen we korte vragen aan elkaar en houden we elkaar op de hoogte van belangrijke dingen waardoor we eventueel vertraging op zouden kunnen lopen.
+
+## Lokaal uploaden
+Tijdens het testen op je lokale host mogen er foto's geupload worden. Als je het wilt pushen naar Github moet je altijd zorgen dat de uploads folder matched met de gegevens van MongoDB.
 
 ## Code regels
 Bij het maken van een nieuwe route waar de gebruiker niet naartoe mag als die niet is ingelogd kan dit stukje code gebruikt worden:
