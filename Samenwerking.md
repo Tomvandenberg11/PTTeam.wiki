@@ -1,3 +1,5 @@
+Samenwerking is key in een teamproject. Daarom hebben we een paar richtlijnen opgesteld waar we ons aan houden.
+
 ## Communicatie
 ### [Github](https://github.com/Tomvandenberg11/PTTeam)
 Github gaat voor taakverdeling en progressie zijn. Hier zullen we ook een takenbord aanmaken zodat we weten wat er allemaal gedaan moet worden. Verder maken we op Github ook issues aan als we bugs vinden en reviewen we elkaars code.
