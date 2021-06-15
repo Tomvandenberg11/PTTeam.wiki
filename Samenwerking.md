@@ -48,7 +48,8 @@ Met Whatsapp spreken we af wanneer we een meeting hebben. Ook stellen we korte v
 
 ## Code regels
 
-### Hulpcode
+
+## Hulpcode
 Bij het maken van een nieuwe route waar de gebruiker niet naartoe mag als die niet is ingelogd kan dit stukje code gebruikt worden:
 ```javascript
 if (req.session.loggedIn) {
