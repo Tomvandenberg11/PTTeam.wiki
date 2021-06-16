@@ -2,7 +2,7 @@ Samenwerking is key in een teamproject. Daarom hebben we een paar richtlijnen op
 
 ## Lokaal uploaden
 Tijdens het testen op je lokale host mogen er foto's geupload worden. Als je het wilt pushen naar Github moet je altijd zorgen dat de uploads folder matched met de gegevens van MongoDB.
-<br><br><br>
+<br><br>
 
 ## Communicatie
 ### [Github](https://github.com/Tomvandenberg11/PTTeam)
