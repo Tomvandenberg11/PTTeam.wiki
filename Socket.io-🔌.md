@@ -31,3 +31,15 @@ Voeg dit toe aan aan je body tag in je html pagina:
 ```
 
 Dit is de minimale instelling om de Socket.IO-verbinding werkend te krijgen.
+
+Socket.io is op event gebaseerd, wat betekent dat de client en de server via events communiceren. Zowel de client als de server kunnen events versturen en ontvangen en elke event bevat een body die in de meeste gevallen een JSON-object is. Hieronder is een voorbeeld van een tweet-gebeurtenis die wordt verszonden door een node.js-server en wordt beluisterd door de client.
+
+``` javascript
+<script src="/socket.io/socket.io.js"></script>
+<script>
+io.on("connection", (socket) => {
+    const tweet = {source: 'Peter', text: "Hello, world!"};
+    socket.emit('tweer', tweet)
+})
+</script>
+```
