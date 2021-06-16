@@ -15,3 +15,5 @@ Getting started | CSSNANO. (2021, 5 mei). CSSNano. https://cssnano.co/docs/getti
 Everything You Need To Know About Socket.IO. (z.d.). Ably Realtime. Geraadpleegd op 16 juni 2021, van https://ably.com/topic/socketio
 
 npm: uglify-js. (2021, 5 juni). Npm. https://www.npmjs.com/package/uglify-js
+
+Understanding Socket.io. (z.d.). Engineering Education (EngEd) Program | Section. Geraadpleegd op 16 juni 2021, van https://www.section.io/engineering-education/understanding-socket/
