@@ -1,7 +1,7 @@
 # Project 🏗
 * [Cocept](https://github.com/Tomvandenberg11/PTTeam/wiki/Concept-%F0%9F%92%A1) 
 * [Requirements](https://github.com/Tomvandenberg11/PTTeam/wiki/Requirements-%E2%9D%97%EF%B8%8F)
-* Stijl
+* [Stijl](https://github.com/Tomvandenberg11/PTTeam/wiki/Stijl-%F0%9F%96%8C)
 
 # Topics 🗃
 * [Sessions](https://github.com/Tomvandenberg11/PTTeam/wiki/Sessions-%E2%8F%B1)
