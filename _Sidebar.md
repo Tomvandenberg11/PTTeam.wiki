@@ -1,12 +1,12 @@
-# Project
+# Project 🏗
 * Concept
 * Requirements
 * Stijl
 
-# Topics
-* [Sessions ⏱](https://github.com/Tomvandenberg11/PTTeam/wiki/Sessions)
+# Topics 🗃
+* [Sessions ⏱](https://github.com/Tomvandenberg11/PTTeam/wiki/Sessions-%E2%8F%B1)
 * [Wachtwoord Hashing 👨‍💻](https://github.com/Tomvandenberg11/PTTeam/wiki/Wachtwoord-hashing-%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB)
 
-# Meta
+# Meta ✏️
 * [Samenwerking 🤝](https://github.com/Tomvandenberg11/PTTeam/wiki/Samenwerking-%F0%9F%A4%9D)
 * [Bronnen 📜](https://github.com/Tomvandenberg11/PTTeam/wiki/Bronnen-%F0%9F%93%9C)
