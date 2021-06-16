@@ -6,6 +6,9 @@
 # Topics 🗃
 * [Sessions](https://github.com/Tomvandenberg11/PTTeam/wiki/Sessions-%E2%8F%B1)
 * [Wachtwoord Hashing](https://github.com/Tomvandenberg11/PTTeam/wiki/Wachtwoord-hashing-%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB)
+* CssNano
+* UglifyJS
+* Socket.io
 
 # Meta ✏️
 * [Samenwerking](https://github.com/Tomvandenberg11/PTTeam/wiki/Samenwerking-%F0%9F%A4%9D)
