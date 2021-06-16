@@ -2,6 +2,7 @@ Met hasing encrypt je een wachtwoord zodat dit niet letterlijk opgeslagen hoeft 
 <br><br><br>
 
 ## [Bcrypt.js](https://www.npmjs.com/package/bcrypt)
+<br>
 ### Installatie
 Je installeerd Bcrypt.js via `npm install bcryptjs` en je zet `const bcrypt = require('bcryptjs');` bij je requirements. Nu is bcrypt geinstalleerd en kan je het gebruiken in je bestand!
 <br><br><br>
