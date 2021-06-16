@@ -48,8 +48,15 @@ Met Whatsapp spreken we af wanneer we een meeting hebben. Ook stellen we korte v
 
 ## Code regels
 
+### Taal
+We hebben afgesproken om in het engels onze code te schrijven. Ook voor onze database zijn de velden engels. Daarnaast maken we ook gebruik van camelCase. De app zelf zal voor de gebruikers nederlands zijn.
 
-## Hulpcode
+### linters
+Linters helpen je om je code te debuggen. ze scannen je code voor gebruikelijke fouten. Dit is vooral handig als je in groepsverband werkt. Iedereen werkt namelijk anders en met een linter kan je richtlijnen opstellen waar iedereen zich aan moet houden.
+
+Binnen ons project gaan we gebruik maken van [eslint](https://eslint.org/docs/rules/linebreak-style) met de configuratie van Airbnb. Iedereen moet zich dus ook aan deze linter houden.
+
+### Hulpcode
 Bij het maken van een nieuwe route waar de gebruiker niet naartoe mag als die niet is ingelogd kan dit stukje code gebruikt worden:
 ```javascript
 if (req.session.loggedIn) {
