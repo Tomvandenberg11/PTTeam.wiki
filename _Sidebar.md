@@ -1,5 +1,3 @@
-* [Home](https://github.com/Tomvandenberg11/PTTeam/wiki)
-
 # Project
 * Concept
 * Requirements
