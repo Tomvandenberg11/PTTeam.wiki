@@ -1,4 +1,4 @@
-Op deze pagina kan je alle features zien die we uitgewerkt hebben binnen onze app! 
+Op deze pagina kan je alle features zien die we uitgewerkt hebben binnen onze app!
 
 * Inloggen/registreren - Je kan een eigen account maken en op basis hiervan ook inloggen
 * Beveiligde wachtwoorden - Het wachtwoord van een gebruiker is beschermd door middel van een hasher
