@@ -9,4 +9,4 @@
 
 # Meta
 * [Samenwerking](https://github.com/Tomvandenberg11/PTTeam/wiki/Samenwerking)
-* Bronnen
+* [Bronnen](https://github.com/Tomvandenberg11/PTTeam/wiki/Bronnen)
