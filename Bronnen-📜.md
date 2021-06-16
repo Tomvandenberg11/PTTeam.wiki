@@ -1,1 +1,7 @@
-Hier komen al onze gebruikte bronnen!
+NodeJS Essentials 33: Express Sessions. (2019, 1 juli). YouTube. <br> https://www.youtube.com/watch?v=hKYjSgyCd60&ab_channel=JuniorDeveloperCentral
+
+npm: bcrypt. (2021, 26 februari). Npm. <br> https://www.npmjs.com/package/bcrypt
+
+npm: express-session. (2021, 19 mei). Npm. <br> https://www.npmjs.com/package/express-session
+
+Goolge fonts - montserrat. (z.d.). Goolge fonts. Geraadpleegd op 16 juni 2021, van <br> https://fonts.google.com/specimen/Montserrat
