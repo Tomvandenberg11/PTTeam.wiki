@@ -1,4 +1,4 @@
-### Welkom op de inten match wiki!
+### Welkom op de Inten match wiki!
 
 #### Stagestress? Niet nodig! Met intern match vind je er zo een!
 
