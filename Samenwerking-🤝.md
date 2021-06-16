@@ -1,4 +1,4 @@
-Samenwerking is key in een teamproject. Daarom hebben we een paar richtlijnen opgesteld waar we ons aan houden.
+Samenwerking is key in een team project. Daarom hebben we een paar richtlijnen opgesteld waar we ons aan houden.
 
 ## Lokaal uploaden
 Tijdens het testen op je lokale host mogen er foto's geupload worden. Als je het wilt pushen naar Github moet je altijd zorgen dat de uploads folder matched met de gegevens van MongoDB.
@@ -12,9 +12,9 @@ Github gaat voor taakverdeling en progressie zijn. Hier zullen we ook een takenb
 #### Takenbord
 - Bij het maken van taken moet een taak aangewezen worden aan iemand. Dit gaan we doen door `Naam -` voor de taak te zetten. Is het een taak die gedaan moet worden door meer dan 1 persoon? Dan laat je de naam leeg.
 
-- Als er een nieuw idee is die nog niet besproken is zet je die in **Function ideas** tab. We gaan bij elke meeting nieuwe ideeen bespreken en kijken of we die kunnen toepassen.
+- Als er een nieuw idee is die nog niet besproken is zet je die in **Function ideas** tab. We gaan bij elke meeting nieuwe ideeën bespreken en kijken of we die kunnen toepassen.
 
-- We hebben 3 statusen voor een taak die uitgevoerd moet worden. **To do** (wanneer iets nog niet begonnen is), **In progress** (Wanneer iets bezig is) en **Done** (wanneer alles van de taak klaar is)
+- We hebben 3 statussen voor een taak die uitgevoerd moet worden. **To do** (wanneer iets nog niet begonnen is), **In progress** (Wanneer iets bezig is) en **Done** (wanneer alles van de taak klaar is)
 <br><br>
 
 #### Issues
@@ -37,7 +37,7 @@ Teams gaat voornamelijk voor meeting zijn. Dit zou dus voor overleg zijn of als 
 
 #### Meeten
 
-- Voor onze meetings hebben we een groep gemaakt. Probeer altijd in die groep te bellen ookal ben je maar met 2. Dan zou de 3e eventueel later ook mee kunnen doen
+- Voor onze meetings hebben we een groep gemaakt. Probeer altijd in die groep te bellen ook al ben je maar met 2. Dan zou de 3e eventueel later ook mee kunnen doen
 
 - Laat mensen buiten het project niet toe. Het zou kunnen zijn dat we belangrijke informatie delen via teams die buitenstaanders niet mogen zien
 <br><br>
@@ -67,7 +67,7 @@ Linters helpen je om je code te debuggen. ze scannen je code voor gebruikelijke 
 Binnen ons project gaan we gebruik maken van [eslint](https://eslint.org/docs/rules/linebreak-style) met de configuratie van Airbnb. Iedereen moet zich dus ook aan deze linter houden.
 <br><br>
 
-### Hulpcode
+### Hulp code
 Bij het maken van een nieuwe route waar de gebruiker niet naartoe mag als die niet is ingelogd kan dit stukje code gebruikt worden:
 ```javascript
 if (req.session.loggedIn) {
