@@ -1,6 +1,6 @@
 # Project 🏗
 * [Concept](https://github.com/Tomvandenberg11/PTTeam/wiki/Concept-%F0%9F%92%A1) 
-* [Features](https://github.com/Tomvandenberg11/PTTeam/wiki/Requirements-%E2%9D%97%EF%B8%8F)
+* [Features](https://github.com/Tomvandenberg11/PTTeam/wiki/Features-%E2%9D%97%EF%B8%8F)
 * [Style](https://github.com/Tomvandenberg11/PTTeam/wiki/Stijl-%F0%9F%96%8C)
 
 # Topics 🗃
