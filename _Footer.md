@@ -1,1 +1,1 @@
-Team 6.1 Intern match - * [Tom van den Berg](https://github.com/Tomvandenberg11) / [First Wongsrila](https://github.com/wongsrila) / [Bas de Roller](https://github.com/Rellor)
+Team 6.1 Intern match - [Tom van den Berg](https://github.com/Tomvandenberg11) / [First Wongsrila](https://github.com/wongsrila) / [Bas de Roller](https://github.com/Rellor)
