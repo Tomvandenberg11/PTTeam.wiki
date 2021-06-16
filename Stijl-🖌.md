@@ -1,12 +1,20 @@
 We hebben onze stijl gebaseerd op de orginelen inten match. We gingen voor een duidelijke interface met vrolijke kleuren. Ook hebben we geprobeerd gender neutraal te zijn met de stijl van onze app. We hebben ook als team afgesproken om ons aan deze stijl te houden binnen het hele project om misverstanden te vermijden.
 
 ## kleur
-background: #FFFFFF
+* Wit: #FFFFFF
+* Licht geel: #fff2cb
+* Geel: #ffea00
+* Donker blauw: #384051
+* Heel licht blauw: #f6fbfd
 
 
 ## Lettertype
+In onze app maken we gebruik van het lettertype `Montserrat` via goolge font. We hebben voor dit lettertype gekozen door de strakke lijnen en professionele uitstraling.
 
-font-family: 'Montserrat', sans-serif;
+De verschillende grotes die we gebruiken zijn:
+* 24px - titels/belangrijke tekst
+* 14px - normale tekst
+* 10px - invoervelden
 
 ## scherm
 
