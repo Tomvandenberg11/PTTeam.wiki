@@ -1,1 +1,1 @@
-Socket.io
+Socket.IO is een bibliotheek die realtime, twee-richting en op gebeurtenissen gebaseerde communicatie tussen de browser en de server mogelijk maakt.
