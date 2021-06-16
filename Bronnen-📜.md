@@ -13,3 +13,5 @@ The MIT License | Open Source Initiative. (z.d.). MIT. Geraadpleegd op 16 juni 2
 Getting started | CSSNANO. (2021, 5 mei). CSSNano. https://cssnano.co/docs/getting-started/
 
 Everything You Need To Know About Socket.IO. (z.d.). Ably Realtime. Geraadpleegd op 16 juni 2021, van https://ably.com/topic/socketio
+
+npm: uglify-js. (2021, 5 juni). Npm. https://www.npmjs.com/package/uglify-js
