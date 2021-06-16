@@ -1,6 +1,4 @@
-[SAMENVATTING SESSIONS]
-
-[Express session](https://www.npmjs.com/package/express-session)
+## [Express session](https://www.npmjs.com/package/express-session)
 
 Als eerste stap in mijn research ben ik een simpel filmpje gaan volgen over het bijhouden van een viewcounter met express session. Hierin heb ik geleerd hoe ik express kan installeren en op een simpele manier kan gebruiken.
 
