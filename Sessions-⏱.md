@@ -5,13 +5,16 @@
 Als eerste stap in mijn research ben ik een simpel filmpje gaan volgen over het bijhouden van een viewcounter met express session. Hierin heb ik geleerd hoe ik express kan installeren en op een simpele manier kan gebruiken.
 
 https://www.youtube.com/watch?v=hKYjSgyCd60&ab_channel=JuniorDeveloperCentral
+<br><br><br>
 
 ## Sessions en cookies
 Het verschil tussen een cookie en een session is de plek waar de data is opgeslagen. Bij een cookie word de data opgeslagen in de browser en zal de browser dus ook de cookie koppelen aan elke HTTP request die gemaakt word. Bij een session is de data opgeslagen op de server. Daarom is de data die opgeslagen word via een session groter dan die van een cookie. Je zou ook niet via een cookie belangrijke of geheime informatie opslaan. Dit zou makkelijk gehacked kunen worden.
+<br><br><br>
 
 ## installatie
 
 Express session is te installeren via `$ npm install express-session` Wanneer je dit gedaan hebt kan je een requirement toevoegen voor express. Deze regel ziet er zo uit: `var session = require('express-session')` Als alles is neergezet kan je beginnen aan de config!
+<br><br><br>
 
 ## Config
 Tijdens het implementeren van express-session moet je je app vertellen om de sessions te gebruiken. Met deze `app.use` zal je een paar opties mee moeten geven. Een voorbeeld daarvan is:
@@ -25,6 +28,7 @@ app.use(session({
 Hierbij zijn secret, resave en saveUninitialized opties.
 
 Wanneer dit allemaal gelukt is kan je sessions gebruiken!
+<br><br><br>
 
 ## Voorbeeld
 In het stukje hieronder zal ik een voorbeeld geven vanuit onze app. Hier gebruiken we sessions om ervoor te zorgen dat een gebruiker in kan loggen en ingelogd blijft wanneer hij/zij naar een andere pagina gaan. Als een gebruiker namelijk niet is ingelogd worden ze herleid naar de login van onze app.
