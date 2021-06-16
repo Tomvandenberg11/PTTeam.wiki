@@ -8,5 +8,5 @@
 * [Wachtwoord Hashing](https://github.com/Tomvandenberg11/PTTeam/wiki/Wachtwoord-hashing)
 
 # Meta
-* [Samenwerking 🤝](https://github.com/Tomvandenberg11/PTTeam/wiki/Samenwerking)
+* [Samenwerking 🤝](https://github.com/Tomvandenberg11/PTTeam/wiki/Samenwerking-%F0%9F%A4%9D)
 * [Bronnen 📜](https://github.com/Tomvandenberg11/PTTeam/wiki/Bronnen-%F0%9F%93%9C)
