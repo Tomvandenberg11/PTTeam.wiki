@@ -11,3 +11,5 @@ Create an Atlas Account — MongoDB Atlas. (z.d.). Mongodb. Geraadpleegd op 12 j
 The MIT License | Open Source Initiative. (z.d.). MIT. Geraadpleegd op 16 juni 2021, van <br> https://opensource.org/licenses/MIT
 
 Getting started | CSSNANO. (2021, 5 mei). CSSNano. https://cssnano.co/docs/getting-started/
+
+Everything You Need To Know About Socket.IO. (z.d.). Ably Realtime. Geraadpleegd op 16 juni 2021, van https://ably.com/topic/socketio
