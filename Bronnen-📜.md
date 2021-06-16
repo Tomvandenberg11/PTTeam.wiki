@@ -4,8 +4,10 @@ npm: bcrypt. (2021, 26 februari). Npm. <br> https://www.npmjs.com/package/bcrypt
 
 npm: express-session. (2021, 19 mei). Npm. <br> https://www.npmjs.com/package/express-session
 
-Goolge fonts - montserrat. (z.d.). Goolge fonts. Geraadpleegd op 16 juni 2021, van <br> https://fonts.google.com/specimen/Montserrat
+Google fonts - montserrat. (z.d.). Goolge fonts. Geraadpleegd op 16 juni 2021, van <br> https://fonts.google.com/specimen/Montserrat
 
 Create an Atlas Account — MongoDB Atlas. (z.d.). Mongodb. Geraadpleegd op 12 juni 2021, van <br> https://docs.atlas.mongodb.com/tutorial/create-atlas-account/
 
 The MIT License | Open Source Initiative. (z.d.). MIT. Geraadpleegd op 16 juni 2021, van <br> https://opensource.org/licenses/MIT
+
+Getting started | CSSNANO. (2021, 5 mei). CSSNano. https://cssnano.co/docs/getting-started/
