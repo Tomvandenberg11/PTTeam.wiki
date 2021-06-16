@@ -1,8 +1,10 @@
 Met hasing encrypt je een wachtwoord zodat dit niet letterlijk opgeslagen hoeft te worden in een database. In plaats daarvan komt er een rij van random letters en cijfers. Hierdoor zijn de wachtwoorden van je gebruikers extra beschermd tegen hackers.
+<br><br><br>
 
 ## [Bcrypt.js](https://www.npmjs.com/package/bcrypt)
 ### Installatie
 Je installeerd Bcrypt.js via `npm install bcryptjs` en je zet `const bcrypt = require('bcryptjs');` bij je requirements. Nu is bcrypt geinstalleerd en kan je het gebruiken in je bestand!
+<br><br><br>
 
 ### Gebruik
 2 delen van bcrypt die wij gebruiken zijn het hashen van een wachtwoord en het teruglezen van een gehashed wachtwoord. Het hashen kan je doen door deze regel code toe te passen.
@@ -25,6 +27,7 @@ const verified = bcrypt.compareSync(submittedPass, storedPass);
 ```
 
 In dit voorbeeld is `submittedPass` het wachtwoord die de gebruiker bij het invoerveld invult op de login pagina en `storedPass` is het wachtwoord die uit de database gehaald word op basis van de naam die is ingevoerd bij het andere deel van de login (req.body.name) Nu dat je deze data hebt kan bcrypt het gehashde wachtwoord vergelijken met het ingevoerde wachtwoord. Dit gebeurt dan ook op de laatste regel met `bcrypt.compareSync();` Vervolgens kan je de const verified gebruiken om de app te laten zien dat de login goed is.
+<br><br><br>
 
 ### Waarschuwing
 Vergis je bij het kijken van extra tutorials niet tussen bcrypt en bcrypt.js want dit zijn aparte hulpmiddelen. We zijn er zelf achter gekomen dat het fijner is om bcrypt.js te gebruiken omdat dit gemakkelijker is om te gebruiken. Er is minder code nodig om het zelfde te doen namelijk.
