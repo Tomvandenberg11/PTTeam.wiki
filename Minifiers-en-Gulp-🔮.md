@@ -11,7 +11,7 @@ Een ander voorbeeld voor een minifier is css-minify. Dit is een simpele minifier
 Voor het minifien van onze CSS hebben we CSSNano gebruikt. Dit is makkelijk te installeren en het komt met een aantal opties. CSSNano is een minifier geschreven in Node.js. CSSNano is ook te gebruiken met Gulp en PostCSS. Deze package wordt nog wel geüpdatet, daarom hebben we voor deze package gekozen. 
 
 ## Gulp
-Gulp is een node.js package dat gebruikt kan worden voor meerdere taken. Gulp kan verschillende taken runnen, zodat dit niet handmatig hoeft te gebeuren. Zo kan Gulp bestanden bekijken en een opdracht uitvoeren wanneer deze bestanden worden gewijzigd. Dit kan bijvoorbeeld handig zijn om code te minifien. Dit kan via Gulp automatisch in plaats van met handmatig met ingewikkelde commands. 
+Gulp is een node.js package dat gebruikt kan worden voor meerdere taken. Gulp kan verschillende taken runnen, zodat dit niet handmatig hoeft te gebeuren. Zo kan Gulp bestanden bekijken en een opdracht uitvoeren wanneer deze bestanden worden gewijzigd. Dit kan bijvoorbeeld handig zijn om code te minifien. Dit kan via Gulp automatisch in plaats van met handmatig met ingewikkelde commands. Andere packages zoals Gulp zijn bijvoorbeeld: Webpack, Grunt en Slush. Dit zijn goede alternatieven, maar Gulp is de meest gebruikte, dus daar is veel documentatie over te vinden en bij Gulp zijn er heel veel opties en aanpassingen beschikbaar.
 
 ## Installatie
 Het installeren en het gebruik van CSSNano is niet ingewikkeld. Eerst moet je ervoor zorgen dat er Node.js geïnstalleerd is in je project. Als dit niet het geval is, kan je [hier](https://nodejs.org/en/) lezen hoe dat moet. Daarna kan je CSSNano installeren via het volgende command: 
