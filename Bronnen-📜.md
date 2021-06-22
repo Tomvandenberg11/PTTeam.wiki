@@ -17,3 +17,13 @@ Everything You Need To Know About Socket.IO. (z.d.). Ably Realtime. Geraadpleegd
 npm: uglify-js. (2021, 5 juni). Npm. https://www.npmjs.com/package/uglify-js
 
 Understanding Socket.io. (z.d.). Engineering Education (EngEd) Program | Section. Geraadpleegd op 16 juni 2021, van https://www.section.io/engineering-education/understanding-socket/
+
+Everytime I run gulp anything, I get a assertion error. - Task function must be specified. (2018, 29 juni). Stack Overflow. https://stackoverflow.com/questions/51098749/everytime-i-run-gulp-anything-i-get-a-assertion-error-task-function-must-be
+
+npm: csswring. (2018, 17 juli). Npm. https://www.npmjs.com/package/csswring
+
+npm: gulp. (2019, 6 mei). Npm. https://www.npmjs.com/package/gulp
+
+postcss/gulp-postcss. (z.d.). GitHub. Geraadpleegd op 22 juni 2021, van https://github.com/postcss/gulp-postcss
+
+Quick Start | gulp.js. (z.d.). Gulpjs.Com. Geraadpleegd op 22 juni 2021, van https://gulpjs.com/docs/en/getting-started/quick-start/
