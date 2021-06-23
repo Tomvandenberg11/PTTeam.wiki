@@ -33,7 +33,7 @@ module.exports = {
 };
 ```
 
-Het is ook nodig om een ```gulpfile,js``` aan te maken. Hierin komen de taken voor Gulp. Zo weet Gulp welke bestanden er gevolgd moeten worden en welke bestanden gecomprimeerd moeten worden. Het script ziet er als volgt uit: 
+Het is ook nodig om een ```gulpfile.js``` aan te maken. Hierin komen de taken voor Gulp. Zo weet Gulp welke bestanden er gevolgd moeten worden en welke bestanden gecomprimeerd moeten worden. Het script ziet er als volgt uit: 
 
 ```
 const gulp = require('gulp');
